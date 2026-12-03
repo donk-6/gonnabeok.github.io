@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-03T05:54:00+08:00",
+  "updatedAt": "2026-12-03T23:10:00+08:00",
   "updatedDate": "2026-12-03",
   "source": "新浪财经",
   "items": [
     {
       "category": "黄金",
-      "title": "今日黄金：金价下探3585美元后企稳，强劲就业数据强化美联储加息预期",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatrpa6852225.shtml",
-      "intro": "12月2日，国际金价在亚洲交易时段探底回升。美国劳动力市场数据强于预期，进一步强化市场对美联储12月加息的预期，美债收益率上升持续压制黄金表现...",
-      "source": "环球市场播报",
-      "time": "15:03"
+      "title": "美联储“左右开弓”：一边准备加息，一边计划注资，黄金和美元会怎么走？",
+      "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-03/doc-inkavyui0374182.shtml",
+      "intro": "文章来源：汇通财经 市场几乎锁定12月9日美联储加息25个基点，两天后却可能重启国债短债购买。华尔街预计初期每月100-150亿美元，有机构甚至看到40亿美元规模...",
+      "source": "市场资讯",
+      "time": "17:12"
     },
     {
       "category": "标普500",
-      "title": "Databricks据悉洽谈新一轮融资 寻求2320亿美元的投前估值",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkauxhn6506529.shtml",
-      "intro": "知情人士透露，Databricks正在洽谈新一轮融资，寻求2320亿美元的投前估值，进一步巩固其全球最具价值初创企业之一的地位。",
+      "title": "花旗预测标普500指数明年底将升至8300点",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavqei2248865.shtml",
+      "intro": "花旗的Scott Chronert把标普500指数2027年底目标位定为8，300点，并表示即使盈利增长放缓，半导体股仍有上涨空间，因为投资者已经消化了前景转黯淡的预期。",
       "source": "环球市场播报",
-      "time": "05:45"
+      "time": "11:40"
     }
   ]
 }
