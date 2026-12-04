@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-03T23:10:00+08:00",
-  "updatedDate": "2026-12-03",
+  "updatedAt": "2026-12-05T05:02:00+08:00",
+  "updatedDate": "2026-12-05",
   "source": "新浪财经",
   "items": [
     {
       "category": "黄金",
-      "title": "美联储“左右开弓”：一边准备加息，一边计划注资，黄金和美元会怎么走？",
-      "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-03/doc-inkavyui0374182.shtml",
-      "intro": "文章来源：汇通财经 市场几乎锁定12月9日美联储加息25个基点，两天后却可能重启国债短债购买。华尔街预计初期每月100-150亿美元，有机构甚至看到40亿美元规模...",
-      "source": "市场资讯",
-      "time": "17:12"
+      "title": "今日黄金：金价回落近2%，但加密货币抛售引发的避险需求有望推动黄金连续两周上涨",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkaycth9777041.shtml",
+      "intro": "12月4日，国际金价在亚洲交易时段大幅回落，但仍有望连续第二周录得上涨。人工智能引发的密码学安全担忧重创加密货币市场，部分资金转向黄金寻求避险...",
+      "source": "环球市场播报",
+      "time": "15:00"
     },
     {
       "category": "标普500",
-      "title": "花旗预测标普500指数明年底将升至8300点",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkavqei2248865.shtml",
-      "intro": "花旗的Scott Chronert把标普500指数2027年底目标位定为8，300点，并表示即使盈利增长放缓，半导体股仍有上涨空间，因为投资者已经消化了前景转黯淡的预期。",
+      "title": "美银：标普500反弹之后，50日均线将成为下一道考验",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkayyxq2075145.shtml",
+      "intro": "美银近期研报指出，标普 500 指数自 11 月低点反弹，重新站上 200 日移动平均线，这是股市大幅抛售过后常见的走势。 不过美银技术策略师保罗・西亚纳表示...",
       "source": "环球市场播报",
-      "time": "11:40"
+      "time": "00:49"
     }
   ]
 }
