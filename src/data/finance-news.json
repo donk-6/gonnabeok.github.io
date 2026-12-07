@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-07T04:46:00+08:00",
+  "updatedAt": "2026-12-07T16:47:00+08:00",
   "updatedDate": "2026-12-07",
   "source": "新浪财经",
   "items": [
     {
       "category": "黄金",
-      "title": "大宗商品综述：油价续挫 铜价回落 科技股跌及就业数据疲软 金价涨",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazrva8287264.shtml",
-      "intro": "原油下跌，交投清淡及整体市场下挫促使投资者在周末前降低风险敞口。伦敦期铜四个交易日来首次下跌，科技股遭抛售以及美国就业数据意外疲软打击投资者情绪...",
+      "title": "金价回落，交易员评估美联储加息意愿",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzes3383813.shtml",
+      "intro": "金价在连续三日上涨后回落，现货金在每盎司 3，755 美元附近。股市失去动能，投资者在美联储议息会议前重新评估加息前景。",
       "source": "环球市场播报",
-      "time": "06:50"
+      "time": "16:12"
     },
     {
       "category": "标普500",
-      "title": "美国股市：标普500指数下跌 科技股担忧及非农就业数据疲软拖累市场",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmph5179527.shtml",
-      "intro": "美国股市大跌，就业数据弱于预期叠加市场对人工智能（AI）交易的担忧加剧，打击了投资者对美股在经历数周动荡后于年底前迎来一波反弹行情的希望。",
+      "title": "WHI因数据泄露取消日本2026年规模最大IPO",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-07/doc-inkchzeq6627272.shtml",
+      "intro": "WHI Holdings宣布推迟原定为本年度日本规模最大的首次公开发行，称数据泄露事件导致这笔规模1050亿日元（折合6.52亿美元）的IPO搁浅。",
       "source": "环球市场播报",
-      "time": "06:14"
+      "time": "16:46"
     }
   ]
 }
