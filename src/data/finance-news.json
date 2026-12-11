@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-10T11:25:00+08:00",
-  "updatedDate": "2026-12-10",
+  "updatedAt": "2026-12-11T14:00:00+08:00",
+  "updatedDate": "2026-12-11",
   "source": "新浪财经",
   "items": [
     {
       "category": "黄金",
-      "title": "国泰君安期货：加息如期而至，黄金静待东风",
-      "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-10/doc-inkcrfus6525840.shtml",
-      "intro": "国泰君安期货市场分析师 张驰宁 Z0020302 今天凌晨，美联储开完今年最后一场议息会议，把利率上调了25个基点，点阵图的中值也跟着上抬了50BP...",
-      "source": "市场资讯",
-      "time": "11:14"
+      "title": "美国德克萨斯州动用应急基金购买了价值5亿美元的金条",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctkts6052527.shtml",
+      "intro": "美国德克萨斯州动用其应急基金（可用于弥补预算缺口的储备金）购买了价值近 5 亿美元的金条。 德克萨斯州审计长唐·赫芬斯的办公室称...",
+      "source": "环球市场播报",
+      "time": "10:16"
     },
     {
       "category": "标普500",
-      "title": "高盛：美联储若释放这一信号，标普500有望大涨1%",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkqy9917053.shtml",
-      "intro": "高盛表示，美股对周三美联储议息会议的反应，关键要看市场所说的点阵图。 等待本周利率决议落地的投资者普遍认为，加息 25 个基点、将利率区间上调至 4%–4...",
+      "title": "经济学家因物价风险将欧洲央行加息预测延至2027年",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctvir4948798.shtml",
+      "intro": "经济学家预测，由于通胀风险不断上升促使货币政策前景趋于鹰派，欧洲央行（ECB）将把加息周期延长至2027年。 根据媒体的一项调查...",
       "source": "环球市场播报",
-      "time": "00:32"
+      "time": "13:18"
     }
   ]
 }
