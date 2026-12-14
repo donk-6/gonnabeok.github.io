@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-13T21:45:00+08:00",
-  "updatedDate": "2026-12-13",
+  "updatedAt": "2026-12-14T22:44:00+08:00",
+  "updatedDate": "2026-12-14",
   "source": "新浪财经",
   "items": [
     {
       "category": "黄金",
-      "title": "12月12日隔夜要闻：美股涨跌不一 科技股反弹 银行股跌入技术性熊市 油价下挫 金价反弹",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvpsx5970217.shtml",
-      "intro": "市场 12月12日收盘：三大指数涨跌不一 纳指涨超1% 费城半导体指数涨超4% 12月12日美股成交额前20：科技与AI龙头强势回暖 美光大涨6...",
+      "title": "今日黄金：延续跌势，美元走强及美联储加息预期构成压力",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkeasum3007014.shtml",
+      "intro": "12月14日，国际金价在亚洲交易时段延续上周跌势，美元指数徘徊在21个月高位附近，叠加市场对美联储明年进一步加息的预期，黄金价格持续承压。",
       "source": "环球市场播报",
-      "time": "07:20"
+      "time": "14:19"
     },
     {
       "category": "标普500",
-      "title": "知名投资者Chanos做空多家私募股权公司 但认为标普500指数估值合理",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcvikz6023052.shtml",
-      "intro": "知名做空人士Jim Chanos表示，他正在做空私募股权公司，理由是这些公司业绩疲软，以及他对私募信贷市场的估值水平感到担忧。",
+      "title": "奥本海默预测标普500指数2027年末将达到8550点",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkecisk7836897.shtml",
+      "intro": "奥本海默机构认为，标普 500 指数到明年年末，较当前水平有望实现两位数百分比涨幅。 周一，该机构将这个大盘宽基指数的2027 年末目标位设定为 8550 点...",
       "source": "环球市场播报",
-      "time": "05:02"
+      "time": "22:24"
     }
   ]
 }
