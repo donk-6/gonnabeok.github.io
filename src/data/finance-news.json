@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-23T14:25:00+08:00",
-  "updatedDate": "2026-12-23",
+  "updatedAt": "2026-12-24T03:11:00+08:00",
+  "updatedDate": "2026-12-24",
   "source": "新浪财经",
   "items": [
     {
       "category": "黄金",
-      "title": "金价跌破3600美元，油价反弹与美联储加息预期持续施压",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcaxh4223346.shtml",
-      "intro": "12月23日，国际金价延续近期跌势，现货黄金最新下跌0.19%，报3592.63美元/盎司，美国黄金期货下跌0.03%。在美元走强、能源价格上涨及美联储进一步加息预期的共同影响下...",
+      "title": "黄金今年恐以17%跌幅收官",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfctuw7709968.shtml",
+      "intro": "经历了惨烈的一年，黄金或将创下2013年以来最差年度表现。尽管中东冲突不断、地缘局势不稳，一向被视为避险资产的黄金，今年年内跌幅却接近17%。",
       "source": "环球市场播报",
-      "time": "14:12"
+      "time": "22:14"
     },
     {
       "category": "标普500",
-      "title": "高盛交易员预计养老基金和CTA买盘将支撑标普500指数反弹",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfamze0619742.shtml",
-      "intro": "高盛的交易部门表示，养老基金、系统化交易策略基金和对冲基金正成为美股买家，为势头减弱的市场反弹提供支撑。 纽约时间周二中午前后，标普500指数下跌0.9%...",
+      "title": "标普下调英伟达信用评级 理由是公司治理风险以及潜在出口管制违规风险",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-23/doc-inkfcifh0873534.shtml",
+      "intro": "公司指出，芯片制造商的内部控制正受到调查 快速摘要 标普全球评级将英伟达的长期发行人信用评级从 AA 下调至 AA-。 标普全球评级表示...",
       "source": "环球市场播报",
-      "time": "03:00"
+      "time": "17:54"
     }
   ]
 }
