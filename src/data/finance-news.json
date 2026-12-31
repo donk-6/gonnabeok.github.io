@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-31T15:05:00+08:00",
-  "updatedDate": "2026-12-31",
+  "updatedAt": "2027-01-01T04:01:00+08:00",
+  "updatedDate": "2027-01-01",
   "source": "新浪财经",
   "items": [
     {
       "category": "黄金",
-      "title": "马来西亚11月官方储备资产降至1313亿美元 黄金储备同比大增32%",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfyxmq1010410.shtml",
-      "intro": "马来西亚国家银行数据显示，11月马来西亚官方储备资产环比减少13.4亿美元（降幅1%）至1313亿美元，降至今年5月以来最低水平，但同比仍增长5.8%。",
+      "title": "黄金料录得2013年以来最差年度表现 地缘冲突与加息拖累行情",
+      "url": "https://finance.sina.com.cn/world/2026-12-31/doc-inkfzize4773768.shtml",
+      "intro": "黄金即将录得2013年以来最大年度跌幅，为动荡的一年画上句号。年内美伊冲突、AI交易退潮叠加全球货币政策收紧，令贵金属行情出现剧烈反转。",
       "source": "环球市场播报",
-      "time": "12:11"
+      "time": "17:09"
     },
     {
       "category": "标普500",
-      "title": "“华尔街神算子”押注美联储明年转鸽，标普500料“剑指”8900点！",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfytcn4812477.shtml",
-      "intro": "文章来源：财联社 有“华尔街神算子”之称、美国投资机构Fundstrat Global Advisors联合创始人兼研究主管Tom Lee认为，随着关税和油价带来的通胀压力在2027年上半年逐步减弱.",
-      "source": "市场资讯",
-      "time": "09:48"
+      "title": "华尔街预计标普500在2027年上涨，但对上涨空间存在明显分歧",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhafes8709456.shtml",
+      "intro": "华尔街策略师正忽略 2026 年动荡的收官行情，押注股市在 2027 年继续走强；尽管市场预计利率还将再加息两次。 标普 500 指数年内上涨约 6%，能源和医疗保健板块领涨...",
+      "source": "环球市场播报",
+      "time": "00:43"
     }
   ]
 }
